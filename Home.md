@@ -1,1 +1,1 @@
-welcome to LiteCore kernel docs page.
+welcome to LiteCore kernel Wiki page.
